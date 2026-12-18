@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlDía UNAB — Caso 15 MVP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-shell">
+    <header class="app-header">
+      <div class="brand-row">
+        <div>
+          <span class="badge-case">Caso 15 · Modo Móvil</span>
+          <h1>AlDía UNAB</h1>
+          <p class="subtitle">Ponte al día en &lt; 2 min entre trabajo y clase</p>
+        </div>
+        <button id="btn-missed-mode" class="btn-missed" type="button" aria-pressed="false">
+          Me perdí la clase
+        </button>
+      </div>
+
+      <div class="stats-bar" aria-label="Resumen rápido">
+        <div class="stat-pill">
+          <strong id="stat-pending">0</strong>
+          <span>Pendientes</span>
+        </div>
+        <div class="stat-pill urgent">
+          <strong id="stat-urgent">0</strong>
+          <span>Cambios urgentes</span>
+        </div>
+        <div class="stat-pill ok">
+          <strong id="stat-done">0</strong>
+          <span>Al día</span>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <select id="filter-course" aria-label="Filtrar por materia">
+          <option value="ALL">Todas las materias</option>
+          <option value="Interacción Digital">Interacción Digital</option>
+          <option value="Analítica Digital">Analítica Digital</option>
+          <option value="Gestión de Proyectos">Gestión de Proyectos</option>
+        </select>
+        <button id="btn-open-form" class="btn-primary-sm" type="button">+ Aviso 15s</button>
+      </div>
+    </header>
+
+    <main class="feed" id="feed-container" aria-live="polite">
+      <!-- Tarjetas renderizadas dinámicamente -->
+    </main>
+
+    <section id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2 id="modal-title">Registrar aviso rápido (15s)</h2>
+          <button id="btn-close-modal" class="btn-icon" type="button" aria-label="Cerrar">✕</button>
+        </div>
+        <form id="notice-form">
+          <label>
+            Materia
+            <select id="input-course" required>
+              <option value="Interacción Digital">Interacción Digital</option>
+              <option value="Analítica Digital">Analítica Digital</option>
+              <option value="Gestión de Proyectos">Gestión de Proyectos</option>
+            </select>
+          </label>
+          <label>
+            Tipo de novedad
+            <select id="input-type" required>
+              <option value="Cambio de fecha">Cambio de fecha (Urgente)</option>
+              <option value="Resumen de clase">Resumen de clase (3 puntos)</option>
+              <option value="Aviso / Tarea">Aviso / Tarea</option>
+            </select>
+          </label>
+          <label>
+            Título corto
+            <input id="input-title" type="text" maxlength="70" placeholder="Ej: Parcial movido al viernes 20" required />
+          </label>
+          <label>
+            Detalle breve (lectura rápida)
+            <textarea id="input-body" rows="3" maxlength="220" placeholder="Qué cambió, fecha límite o los 3 puntos vistos en clase..." required></textarea>
+          </label>
+          <label>
+            Fecha clave (opcional)
+            <input id="input-date" type="date" />
+          </label>
+          <div class="modal-actions">
+            <button type="button" id="btn-cancel-modal" class="btn-secondary">Cancelar</button>
+            <button type="submit" class="btn-primary">Publicar aviso</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <span>Sin depender del docente · Verificado entre compañeros</span>
+      <button id="btn-reset-demo" class="btn-link" type="button">Restaurar demo</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

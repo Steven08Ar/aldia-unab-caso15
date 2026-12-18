@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Estructura de la Ficha — Del reto al MVP (Caso 15)</title>
+  <style>
+    @page { size: A4; margin: 16mm 14mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: #0f172a;
+      font-size: 10.5pt;
+      line-height: 1.4;
+      margin: 0;
+    }
+    .header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+    .header .org { font-size: 8.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #93c5fd; }
+    .header h1 { margin: 4px 0 2px; font-size: 16pt; }
+    .header p { margin: 0; font-size: 9.5pt; color: #cbd5e1; }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 9.5pt;
+    }
+    .part {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      page-break-inside: avoid;
+      overflow: hidden;
+    }
+    .part-title {
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 7px 12px;
+      font-weight: 700;
+      font-size: 11pt;
+    }
+    .part-body { padding: 10px 12px; }
+    .field {
+      border-bottom: 1px dashed #e2e8f0;
+      padding: 6px 0;
+    }
+    .field:last-child { border-bottom: none; }
+    .field-label { font-weight: 700; color: #1e293b; }
+    .badge {
+      display: inline-block;
+      font-size: 8pt;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #dbeafe;
+      color: #1d4ed8;
+      margin-left: 6px;
+    }
+    .badge.warn { background: #fef3c7; color: #92400e; }
+    .box {
+      margin-top: 4px;
+      padding: 6px 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      font-size: 9.5pt;
+      color: #334155;
+      white-space: pre-wrap;
+    }
+    .opts { margin: 4px 0 0 14px; padding: 0; font-size: 9.5pt; color: #334155; }
+    .note {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      padding: 8px 10px;
+      font-size: 9.5pt;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="org">Centro de Competencias Digitales · Facultad de Ingenierías · UNAB</div>
+    <h1>Estructura de la Ficha: Del reto al MVP — Caso 15</h1>
+    <p>Guía visual con todos los campos, reglas, mínimos de palabras y borradores para diligenciar en Canvas</p>
+  </div>
+
+  <div class="meta-grid">
+    <div><strong>Estudiante:</strong> Arias Estupiñan, Santiago Steven</div>
+    <div><strong>Correo:</strong> sarias202@unab.edu.co</div>
+    <div><strong>Caso asignado:</strong> Caso 15 (Estudiar y trabajar al mismo tiempo)</div>
+    <div><strong>Profesor (Editor en todo):</strong> jbarrios212@unab.edu.co</div>
+  </div>
+
+  <div class="note">
+    <strong>Nota de uso:</strong> Muchos campos en Canvas tienen la etiqueta <code>SOLO ESCRITURA</code> (no permiten pegar). Usa este PDF como plantilla de referencia para escribir tus respuestas reales y verificar que no falte ningún enlace ni confirmación.
+  </div>
+
+  <!-- PARTE 1 -->
+  <section class="part">
+    <div class="part-title">Parte 1 de 8: Equipo, caso y reglas del proyecto (3 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">1.1 Integrantes del equipo* <span class="badge">3 a 5 filas · Rol · Entrega principal</span></div>
+        <div class="box">Fila 1: Arias Estupiñan, Santiago Steven | sarias202@unab.edu.co | [Tu ID] | Rol: Coordinación y comunicación | [x] Hace la entrega principal
+(Nota: La ficha exige formato de equipo de 3 a 5 integrantes; verifica si te deja avanzar individual o consulta con el docente).</div>
+      </div>
+      <div class="field">
+        <div class="field-label">1.2 ¿Qué caso van a trabajar?*</div>
+        <ul class="opts"><li>(x) El caso asignado (Caso 15) &nbsp;&nbsp; ( ) Otro caso</li></ul>
+      </div>
+      <div class="field">
+        <div class="field-label">1.3 Antes de continuar, confirmen* <span class="badge">3 casillas</span></div>
+        <div class="box">[x] Leímos el caso completo  [x] Cuenta propia en herramientas  [x] Profesor como editor/colaborador</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTE 2 -->
+  <section class="part">
+    <div class="part-title">Parte 2 de 8: Investigar: escuchar a los usuarios — Google Forms (10 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">2.1 ¿A quiénes investigaron?* <span class="badge warn">Mín. 20 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Se investigó a estudiantes universitarios que trabajan medio tiempo o tiempo completo mientras cursan sus materias, quienes enfrentan poco tiempo libre, cruces de horario laboral y dificultades para seguir avisos dados verbalmente en clase.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.2 ¿Qué querían descubrir con la investigación?* <span class="badge warn">Mín. 20 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Queríamos descubrir con qué frecuencia pierden cambios de fecha o avisos orales, qué canales usan hoy para ponerse al día, cuánto tiempo real tienen en sus pausas y qué solución móvil les sería útil.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.3 Preguntas del formulario* <span class="badge">Mín. 5 filas</span></div>
+        <div class="box">1) Situación laboral actual (Opción múltiple) | 2) Frecuencia con que pierde avisos orales (Opción múltiple) | 3) Cómo se pone al día (Casillas) | 4) Dispositivo principal (Opción múltiple) | 5) Tiempo continuo en pausas (Opción múltiple) | 6) Qué ayudaría sin depender del docente (Párrafo)</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.4 Enlace del formulario de Google Forms*</div>
+        <div class="box">https://docs.google.com/forms/d/1gNTEn7k9E91FXGmYEGvOxBXoWRplerADt2OqUIGdTew/edit</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.5 Enlace de la hoja de respuestas*</div>
+        <div class="box">https://docs.google.com/spreadsheets/d/1HC5j6GMv0qmV8akbh5FkUnLFWXykG-AzgZhyiAVEP9o/edit?resourcekey=&amp;gid=827888610#gid=827888610</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.6 Número de respuestas recibidas* <span class="badge warn">Mín. 15 reales · SOLO ESCRITURA</span></div>
+        <div class="box">[Escribir cantidad real obtenida, ej. 15]</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.7 ¿Además de la encuesta hicieron entrevistas?*</div>
+        <ul class="opts"><li>( ) No, solo la encuesta &nbsp; ( ) Sí, en persona &nbsp; ( ) Sí, por videollamada</li></ul>
+      </div>
+      <div class="field">
+        <div class="field-label">2.8 Hallazgos de la investigación* <span class="badge">Mín. 3 filas (Hallazgo + Dato real)</span></div>
+        <div class="box">[Completar con 3 hallazgos y porcentajes reales de la hoja de respuestas]</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.9 ¿Qué descubrieron que no esperaban o que contradice el caso?* <span class="badge warn">Mín. 30 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">[Escribir mínimo 30 palabras basadas en los resultados reales de tus encuestados]</div>
+      </div>
+      <div class="field">
+        <div class="field-label">2.10 Confirmaciones* <span class="badge">4 casillas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTE 3 -->
+  <section class="part">
+    <div class="part-title">Parte 3 de 8: Comprender: definir el problema — Documento compartido (8 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">3.1 Enlace del documento compartido*</div>
+        <div class="box">https://docs.google.com/document/d/1sA0QGV443EFcwqcXDkgKgnCRvkGkMmDSvo0j_hUb8QU/edit?tab=t.0</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.2 Mapa de empatía* <span class="badge">4 filas: Dice, Piensa, Hace, Siente (mín. 8 palabras c/u)</span></div>
+        <div class="box">Ver contenido completo en Google Doc «Comprender — Caso 15» o en 02_Comprender_Caso_15.md</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.3 Su usuario tipo* <span class="badge warn">Mín. 40 palabras</span></div>
+        <div class="box">Estudiante universitario de pregrado (20 a 26 años) que trabaja medio tiempo o tiempo completo para sostener sus estudios. Se conecta principalmente desde su celular en trayectos o descansos de 5 a 10 minutos, asiste de forma intermitente por cruces de horario o llega cansado tras su jornada laboral, y necesita claridad inmediata sobre cambios de fecha y temas vistos.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.4 Necesidades del usuario* <span class="badge">Mín. 2 filas (Necesidad, Por qué, Hallazgo)</span></div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.5 Definición del problema* <span class="badge warn">Mín. 20 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Los estudiantes universitarios que trabajan medio tiempo o tiempo completo pierden continuidad académica porque los cambios de fecha y avisos importantes suelen darse verbalmente en clase y se dispersan en conversaciones informales.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.6 Su pregunta «¿Cómo podríamos…?»* <span class="badge warn">Máx. 220 car. · SOLO ESCRITURA</span></div>
+        <div class="box">¿Cómo podríamos permitir que un estudiante universitario que trabaja se entere en menos de 2 minutos desde su celular de cambios de fecha, avisos clave y temas vistos en clase, sin depender de que el docente cambie su metodología?</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.7 Diferencia frente al reto inicial* <span class="badge warn">Mín. 25 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">El reto inicial planteaba de forma general cómo ayudar a los estudiantes que trabajan a no quedarse atrás. Con el análisis del caso se acotó a tres restricciones reales: consultar la información en menos de dos minutos desde el celular, eliminar la dependencia de pedir favores en chats largos y no exigir cambios al profesor.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">3.8 Confirmaciones* <span class="badge">3 casillas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTE 4 -->
+  <section class="part">
+    <div class="part-title">Parte 4 de 8: Idear: muchas ideas, una elegida — Miro o FigJam (9 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">4.1 Herramienta* &amp; 4.2 Enlace del tablero*</div>
+        <div class="box">( ) Miro  ( ) FigJam | Enlace: [Pegar enlace de tu tablero compartido con jbarrios212@unab.edu.co]</div>
+      </div>
+      <div class="field">
+        <div class="field-label">4.3 Técnicas* / 4.4 Cantidad de ideas* / 4.5 Cómo eligieron* / 4.6 Ideas finalistas (3 a 5)*</div>
+        <div class="box">Técnicas: Lluvia de ideas | Ideas: 8 | Selección: Matriz impacto–esfuerzo | Ver 3 finalistas en 03_Ideacion_Matriz_Impacto_Esfuerzo.md</div>
+      </div>
+      <div class="field">
+        <div class="field-label">4.7 La idea elegida* &amp; 4.8 ¿Por qué eligieron esa idea?* <span class="badge warn">Mín. 40 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Idea: AlDía UNAB: tablero móvil de avisos verificados entre pares, cambios de fecha por urgencia y modo "Me perdí la clase de hoy" en menos de 2 minutos.
+Por qué: Se eligió porque responde directamente a las dos condiciones del Caso 15: está diseñada para consultarse desde el celular en menos de dos minutos durante pausas laborales o trayectos, y no depende de que el profesor cambie su clase, ya que los propios estudiantes registran y validan avisos en segundos.</div>
+      </div>
+      <div class="field"><div class="field-label">4.9 Confirmaciones* <span class="badge">3 casillas</span></div></div>
+    </div>
+  </section>
+
+  <!-- PARTE 5 -->
+  <section class="part">
+    <div class="part-title">Parte 5 de 8: Prototipar: hacer visible la solución — Canva, Notion o Figma (7 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">5.1 Herramienta* &amp; 5.2 Enlace del prototipo* &amp; 5.3 Tipo*</div>
+        <div class="box">(x) Canva | Enlace: https://www.canva.com/design/DAHeBzbJZTs/ci-ZX6Xyy6niuhNgxJDwlg/edit | Tipo: Pantallas de una app o web</div>
+      </div>
+      <div class="field">
+        <div class="field-label">5.4 Propuesta de valor* <span class="badge warn">Mín. 40 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">AlDía UNAB es una aplicación web móvil ligera que centraliza cambios de fecha, avisos confirmados por compañeros y un resumen en tres puntos por clase perdida. Permite que cualquier estudiante que trabaja se ponga al día en menos de dos minutos desde su celular, sin depender del docente ni leer chats extensos.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">5.5 Pantallas o partes* <span class="badge">Mín. 3 filas</span></div>
+        <div class="box">1) Inicio ("Tu resumen en 60s") | 2) Modo "Me perdí la clase" + Marcar al día | 3) Publicar aviso rápido (15s)</div>
+      </div>
+      <div class="field">
+        <div class="field-label">5.6 Decisiones de diseño* <span class="badge warn">Mín. 30 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Se optó por un diseño móvil vertical de alto contraste, tarjetas breves con etiquetas de urgencia en rojo y un botón directo de "Me perdí la clase" para reducir la carga cognitiva y facilitar la lectura rápida en una mano.</div>
+      </div>
+      <div class="field"><div class="field-label">5.7 Confirmaciones* <span class="badge">3 casillas</span></div></div>
+    </div>
+  </section>
+
+  <!-- PARTE 6 -->
+  <section class="part">
+    <div class="part-title">Parte 6 de 8: Construir el MVP con IA (7 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">6.1 Herramienta IA* / 6.2 Enlace conversación* / 6.3 Enlace MVP funcionando*</div>
+        <div class="box">( ) ChatGPT (x) Gemini ( ) Copilot ( ) Claude
+Conversación: [Pegar enlace público] | MVP: [Enlace GitHub Pages]</div>
+      </div>
+      <div class="field">
+        <div class="field-label">6.4 Funciones del MVP* <span class="badge">Mín. 2 filas</span></div>
+        <div class="box">1) Filtro "Me perdí la clase" y marcar al día (Funciona) | 2) Publicar aviso en 15s y confirmación entre pares (Funciona)</div>
+      </div>
+      <div class="field">
+        <div class="field-label">6.5 ¿Qué decidió el equipo y qué hizo la IA?* <span class="badge warn">Mín. 40 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Yo definí el problema del Caso 15, la arquitectura de información móvil, las categorías de avisos, el filtro "Me perdí la clase" y los criterios de simplicidad sin depender del docente; la herramienta de IA generó la estructura HTML, estilos CSS responsivos y la lógica JavaScript con almacenamiento local.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">6.6 Limitaciones y riesgos del MVP* <span class="badge warn">Mín. 25 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">El MVP actual guarda los avisos en el navegador local (localStorage) y no cuenta aún con base de datos en la nube ni autenticación institucional para sincronizar entre distintos dispositivos.</div>
+      </div>
+      <div class="field"><div class="field-label">6.7 Confirmaciones* <span class="badge">3 casillas</span></div></div>
+    </div>
+  </section>
+
+  <!-- PARTE 7 -->
+  <section class="part">
+    <div class="part-title">Parte 7 de 8: Probar con usuarios reales (6 ítems)</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">7.1 Qué probaron* / 7.2 Tareas asignadas* <span class="badge warn">Mín. 15 palabras · SOLO ESCRITURA</span></div>
+        <div class="box">Probaron: Los dos (prototipo y MVP) | Tareas: Encontrar el cambio de fecha urgente, marcar la novedad como puesta al día y publicar un nuevo aviso rápido.</div>
+      </div>
+      <div class="field">
+        <div class="field-label">7.3 Pruebas con usuarios* <span class="badge">Mín. 2 participantes reales + evidencia en Drive</span></div>
+      </div>
+      <div class="field">
+        <div class="field-label">7.4 Mejoras a partir de pruebas* <span class="badge">Mín. 2 filas</span> / 7.5 Qué confirmaron y qué falló* <span class="badge warn">Mín. 40 palabras</span> / 7.6 Confirmaciones*</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTE 8 & ENTREGA -->
+  <section class="part">
+    <div class="part-title">Parte 8 de 8: Trabajo en equipo y cierre (5 ítems) + Entrega PDF</div>
+    <div class="part-body">
+      <div class="field">
+        <div class="field-label">8.1 Canal* / 8.2 Reuniones* (mín. 1 con evidencia) / 8.3 Aprendizajes Design Thinking* <span class="badge warn">Mín. 40 palabras</span> / 8.4 Reflexión colaborativa* <span class="badge warn">Mín. 30 palabras</span> / 8.5 Confirmaciones*</div>
+      </div>
+      <div class="field">
+        <div class="field-label">Entrega: Generar PDF certificado en Canvas</div>
+        <div class="box">Al llegar al 100% en la ficha, marcar la declaración de autoría y hacer clic en «Generar entrega en PDF». Luego subir ese PDF certificado en la tarea U3. RAE 3.2.</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
